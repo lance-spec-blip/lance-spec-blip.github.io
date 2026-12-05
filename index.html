@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Lance's portfolio - Aspiring quantum algorithm developer with a background in chemistry specializing in quantum simulation.">
+        <title>Lance | Quantum Algorithm Developer &amp; Chemist</title><link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <script src="https://kit.fontawesome.com/279ff1a400.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main-content" aria-label="Skip to main content">Skip to main content</a>
+        <header id="header">
+            <nav aria-label="Primary Navigation">
+                    <a href="#header" class="logo-link">
+                        <img src="images/logo.jpg" class="logo" width="243" height="107" alt="Lance personal brand logo">
+                    </a>
+                    <div class="nav-controls">
+                        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="sidemenu">
+                            <i class="fa-solid fa-bars" aria-hidden="true"></i> Menu
+                        </button>
+                    </div>
+                    <ul id="sidemenu" class="nav-links">
+                        <li><a href="#header">Home</a></li>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#portfolio">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><button type="button" id="theme-toggle" class="theme-btn" aria-label="Switch to light mode">
+                            <i class="fa-solid fa-sun" aria-hidden="true"></i> Light Mode
+                        </button></li>
+                    </ul>
+                </nav>
+            <div class="container">
+                <div class="header-text">
+                    <p class="hero-tag">Quantum Algorithm Developer &amp; Chemist</p>
+                    <h1>Hi, I'm <span>Lance</span><br>Bridging Chemistry &amp; Quantum Computing</h1>
+                    <p class="hero-summary">Chemistry graduate from FIU building Python simulations, matrix models, and quantum algorithm prototypes.</p>
+                    <a href="#portfolio" class="btn btn2 hero-cta">Explore My Projects</a>
+                </div>
+            </div>
+        </header>
+        <main id="main-content">
+            <!-- ==================== ABOUT ME ==================== -->
+            <section id="about">
+                <div class="container">
+                    <div class="row">
+                        <div class="about-col-1">
+                            <img src="images/about.jpg" width="624" height="811" loading="lazy" alt="Abstract visualization of a multi-qubit quantum circuit with connected logic gates">
+                        </div>
+                        <div class="about-col-2">
+                            <h2 class="sub-title">About Me</h2>
+                            <p>I am a Chemistry graduate from Florida International University (FIU) with a strong passion for programming and quantum science. My goal is to combine physical chemistry and software engineering to develop quantum algorithms that accelerate discovery in molecular simulation, materials science, and cybersecurity.</p>
+                               <div class="tab-titles" role="tablist" aria-label="About Me Details">
+                                <button type="button" class="tab-links active-link" role="tab" aria-selected="true" aria-controls="focus" onclick="opentab(event, 'focus')">Research Focus</button>
+                                <button type="button" class="tab-links" role="tab" aria-selected="false" aria-controls="experience" onclick="opentab(event, 'experience')">Experience</button>
+                                <button type="button" class="tab-links" role="tab" aria-selected="false" aria-controls="education" onclick="opentab(event, 'education')">Education</button>
+                            </div>
+                            <div class="tab-contents active-tab" id="focus" role="tabpanel">
+                                <ul>
+                                    <li><span>Quantum Algorithms</span><br>Exploring quantum gates, state vectors, and unitary matrix transformations.</li>
+                                    <li><span>Molecular Modeling</span><br>Applying quantum mechanics and Python scripting to chemical systems.</li>
+                                    <li><span>Accessible Web Engineering</span><br>Designing responsive and accessible scientific tools.</li>
+                                </ul>
+                            </div>
+                            <div class="tab-contents" id="experience" role="tabpanel">
+                                <ul>
+                                    <li><span>2026 - Present</span><br>Independent study in quantum computing and Python algorithm workflows.</li>
+                                    <li><span>2024 - 2026</span><br>Undergraduate B.S. in Chemistry and Laboratory Research at FIU.</li>
+                                </ul>
+                            </div>
+                            <div class="tab-contents" id="education" role="tabpanel">
+                                <ul>
+                                    <li><span>Expected Dec 2026</span><br>Bachelor of Science in Chemistry, Florida International University (FIU).</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ==================== SKILLS ==================== -->
+            <section id="skills">
+                <div class="container">
+                    <h2 class="sub-title">Technical Skills</h2>
+                    <div class="services-list">
+                        <article class="skill-card">
+                            <i class="fa-solid fa-atom" aria-hidden="true"></i>
+                            <h3>Quantum Computing Foundations</h3>
+                            <p>Qubit state representation, superposition, unitary matrices, conjugate transpose operations, and introductory quantum circuits.</p>
+                        </article>
+                        <article class="skill-card">
+                            <i class="fa-solid fa-code" aria-hidden="true"></i>
+                            <h3>Programming &amp; Web Design</h3>
+                            <p>HTML5, CSS3, JavaScript, and Python fundamentals.</p>
+                        </article>
+                        <article class="skill-card">
+                            <i class="fa-solid fa-flask" aria-hidden="true"></i>
+                            <h3>Physical Chemistry</h3>
+                            <p>Quantum mechanics of simple atoms and molecules, spectroscopy, statistical data analysis, and scientific reporting.</p>
+                        </article>
+                    </div>
+                    <div class="table-wrapper">
+                        <table class="skills-table">
+                            <caption>Summary of Technical Skills, Scientific Background, and Proficiency Levels</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Domain</th>
+                                    <th scope="col">Skill / Tool</th>
+                                    <th scope="col">Application</th>
+                                    <th scope="col">Experience Level</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Quantum Computing</td>
+                                    <td>Qubit States &amp; Unitary Gates</td>
+                                    <td>Superposition, matrix transformations, and circuit logic</td>
+                                    <td>Foundational</td>
+                                </tr>
+                                <tr>
+                                    <td>Programming</td>
+                                    <td>Python</td>
+                                    <td>Data modeling workflows and scientific scripting</td>
+                                    <td>Intermediate (Rebuilding)</td>
+                                </tr>
+                                <tr>
+                                    <td>Web Development</td>
+                                    <td>HTML5 &amp; CSS3</td>
+                                    <td>Semantic markup, Flexbox, Grid, and mobile-first design</td>
+                                    <td>Proficient</td>
+                                </tr>
+                                <tr>
+                                    <td>Web Interactivity</td>
+                                    <td>JavaScript (ES6)</td>
+                                    <td>DOM manipulation, event handling, and form validation</td>
+                                    <td>Intermediate</td>
+                                </tr>
+                                <tr>
+                                    <td>Physical Science</td>
+                                    <td>Physical Chemistry &amp; Quantum Mechanics</td>
+                                    <td>Wavefunctions, spectroscopy, and molecular systems</td>
+                                    <td>Advanced Undergraduate</td>
+                                </tr>
+                                <tr>
+                                    <td>Laboratory &amp; Data</td>
+                                    <td>Analytical Instrumentation &amp; Statistics</td>
+                                    <td>Confidence intervals, error analysis, and lab reporting</td>
+                                    <td>Proficient</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+            <!-- ==================== PROJECTS ==================== -->
+            <section id="portfolio">
+                <div class="container">
+                    <h2 class="sub-title">Quantum &amp; Coding Projects</h2>
+                    <div class="work-list" id="work-list"></div>
+                </div>
+            </section>
+            <!-- ==================== CONTACT ==================== -->
+            <section id="contact">
+                <div class="container">
+                    <div class="row">
+                        <div class="contact-left">
+                            <h2 class="sub-title">Contact Me</h2>
+                            <p><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> contact@example.com</p>
+                            <p><i class="fa-solid fa-square-phone" aria-hidden="true"></i> 0123456789</p>
+                            <div class="social-icons">
+                                <a href="https://github.com/lance-spec-blip" target="_blank" rel="noopener noreferrer" aria-label="Visit Lance's GitHub profile">
+                                    <i class="fa-brands fa-square-github" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="contact-right">
+                            <form id="contact-form" novalidate>
+                                <div class="form-group">
+                                    <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+                                    <input type="text" id="full-name" name="fullName" placeholder="e.g., Jordan Taylor" required minlength="2" maxlength="60" pattern="[A-Za-z\s'\-]{2,60}">
+                                    <span class="error-msg" id="name-error" aria-live="polite"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                                    <input type="email" id="email" name="email" placeholder="e.g., jordan@example.com" required maxlength="100">
+                                    <span class="error-msg" id="email-error" aria-live="polite"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="topic">Inquiry Topic <span aria-hidden="true">*</span></label>
+                                    <select id="topic" name="topic" required>
+                                        <option value="">-- Select a topic --</option>
+                                        <option value="quantum">Quantum Algorithm Research</option>
+                                        <option value="coding">Python / Web Development Project</option>
+                                        <option value="academic">Academic / FIU Chemistry Inquiry</option>
+                                        <option value="general">General Networking</option>
+                                    </select>
+                                    <span class="error-msg" id="topic-error" aria-live="polite"></span>
+                                </div>
+
+                                <fieldset class="form-fieldset">
+                                    <legend>Preferred Reply Method <span aria-hidden="true">*</span></legend>
+                                    <div class="radio-group">
+                                        <label class="inline-label" for="reply-email">
+                                            <input type="radio" id="reply-email" name="replyMethod" value="Email" checked required>
+                                            Email
+                                        </label>
+                                        <label class="inline-label" for="reply-github">
+                                            <input type="radio" id="reply-github" name="replyMethod" value="GitHub">
+                                            GitHub
+                                        </label>
+                                    </div>
+                                </fieldset>
+
+                                <div class="form-group">
+                                    <label for="target-date">Target Follow-Up Date (Optional)</label>
+                                    <input type="date" id="target-date" name="targetDate">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message">Message <span aria-hidden="true">*</span></label>
+                                    <textarea id="message" name="message" rows="5" placeholder="Write your message here (at least 15 characters)..." required minlength="15" maxlength="500"></textarea>
+                                    <span class="error-msg" id="message-error" aria-live="polite"></span>
+                                </div>
+
+                                <div class="form-group checkbox-group">
+                                    <label class="inline-label" for="consent">
+                                        <input type="checkbox" id="consent" name="consent" required>
+                                        I confirm this inquiry does not include sensitive personal information. <span aria-hidden="true">*</span>
+                                    </label>
+                                    <span class="error-msg" id="consent-error" aria-live="polite"></span>
+                                </div>
+
+                                <button type="submit" class="btn btn2">Send Message</button>
+                                <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="container footer-content">
+                <p>&copy; 2026 Built by Lance.</p>
+                <a href="#header" class="back-to-top">Back to top</a>
+            </div>
+        </footer>
+        <script src="script.js" defer></script>
+    </body>
+</html>
