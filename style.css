@@ -301,24 +301,35 @@ body.light-mode .services-list article {
     margin-bottom: 15px;
 }
 .services-list article:hover,
+.services-list article:focus-visible,
 .services-list article:focus-within {
     background: #CF21FF;
     color: #ffffff;
     transform: translateY(-8px);
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
 }
 .services-list article:hover svg,
-.services-list article:focus-within svg {
+.services-list article:focus-visible svg,
+.services-list article:focus-within svg,
+.services-list article:hover i,
+.services-list article:focus-visible i,
+.services-list article:focus-within i {
     color: #ffffff;
 }
 body.light-mode .services-list article:hover,
+body.light-mode .services-list article:focus-visible,
 body.light-mode .services-list article:focus-within {
     background: #CF21FF;
     color: #ffffff;
+    outline: 2px solid #111111;
+    outline-offset: 3px;
 }
-
 body.light-mode .services-list article:hover svg,
+body.light-mode .services-list article:focus-visible svg,
 body.light-mode .services-list article:focus-within svg,
 body.light-mode .services-list article:hover i,
+body.light-mode .services-list article:focus-visible i,
 body.light-mode .services-list article:focus-within i {
     color: #ffffff;
 }
